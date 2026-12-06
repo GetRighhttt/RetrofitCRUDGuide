@@ -1,5 +1,7 @@
 # RetrofitCRUDGuide
 
+![An illustrated Android phone sends a request to a server and receives a response](docs/readme-header.jpg)
+
 My Android networking notes and Retrofit example. The app retrieves posts and user details from JSONPlaceholder. The notes cover converters, concurrency, REST, and HTTP methods.
 
 Retrofit is a type-safe HTTP client for Android and the JVM. An annotated interface defines HTTP requests as methods the app can call.
